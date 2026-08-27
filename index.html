@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Matvei Shakhurdin → Salmon / Project Manager (Growth)</title>
+<meta name="description" content="Application for Project Manager (Growth). Four years owning campaign delivery end to end — from request intake to launch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#111111;
+    --paper:#F4F5F7;
+    --white:#FFFFFF;
+    --coral:#E4533C;
+    --coral-2:#EE6B4E;
+    --crimson:#C9364C;
+    --peach:#F7C9A0;
+    --purple:#2B1055;
+    --blue:#2E6BE6;
+    --blue-2:#7EB0F5;
+    --grey:#6A6B72;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition-duration:.001ms !important;animation-duration:.001ms !important}
+  }
+  body{
+    margin:0;background:var(--white);color:var(--ink);
+    font-family:'Manrope',system-ui,sans-serif;font-size:17px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:8px}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+
+  h1,h2,h3{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.03;margin:0}
+
+  .pill{
+    display:inline-block;padding:8px 18px;border-radius:999px;
+    font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    background:var(--purple);color:#fff;
+  }
+  .pill.ghost{background:rgba(255,255,255,.25);color:#fff;backdrop-filter:blur(4px)}
+
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:17px 34px;border-radius:999px;font-weight:700;font-size:17px;
+    text-decoration:none;transition:transform .18s ease, background .18s ease, color .18s ease;
+  }
+  .btn-white{background:#fff;color:var(--ink)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-line{border:2px solid rgba(17,17,17,.22)}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-white:hover{background:var(--peach)}
+  .btn-dark:hover{background:var(--coral)}
+  .btn-line:hover{border-color:var(--ink)}
+
+  /* ---------- header ---------- */
+  .top{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid rgba(17,17,17,.07);
+  }
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px}
+  .logo{display:inline-block;font-weight:800;font-size:22px;letter-spacing:-.03em;text-decoration:none}
+  .top nav{display:flex;align-items:center;gap:28px;font-weight:600;font-size:16px}
+  .top nav a{text-decoration:none;opacity:.75;transition:opacity .18s ease}
+  .top nav a:hover{opacity:1}
+  .top .btn{padding:11px 22px;font-size:15px}
+  .top nav{gap:22px}
+  @media (max-width:900px){ .top nav a:not(.btn){display:none} }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:linear-gradient(178deg,#C4344B 0%,#DB4A40 34%,#EE7F55 62%,#F7C49A 86%,#FBE0C4 100%);
+    color:#fff;text-align:center;padding:78px 0 96px;
+  }
+  .hero h1{font-size:clamp(42px,6.4vw,86px);max-width:16ch;margin:26px auto 0}
+  .hero p{max-width:52ch;margin:24px auto 0;font-size:19px;color:rgba(255,255,255,.92)}
+  .hero .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+  .hero .meta{margin-top:30px;font-size:15px;color:rgba(255,255,255,.8)}
+
+  /* ---------- cards ---------- */
+  section{padding:96px 0}
+  .sec-head{text-align:center;margin-bottom:56px}
+  .sec-head h2{font-size:clamp(32px,4.8vw,62px);margin-top:18px}
+  .sec-head p{max-width:58ch;margin:20px auto 0;color:var(--grey);font-size:18px}
+
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .bigcard{
+    border-radius:30px;padding:44px 46px;color:#fff;min-height:330px;
+    display:flex;flex-direction:column;
+    transition:transform .22s ease;
+  }
+  .bigcard:hover{transform:translateY(-5px)}
+  .bigcard h3{font-size:clamp(26px,2.8vw,38px);margin:22px 0 16px}
+  .bigcard p{margin:0;color:rgba(255,255,255,.86);font-size:17px}
+  .c-dark{background:linear-gradient(150deg,#1C1B3A 0%,#3A2350 55%,#8C3F52 100%)}
+  .c-blue{background:linear-gradient(150deg,#2E6BE6 0%,#5E96F0 60%,#A9CEF8 100%)}
+  .c-coral{background:linear-gradient(150deg,#C9364C 0%,#E4533C 60%,#F5A97E 100%)}
+  .c-plum{background:linear-gradient(150deg,#2B1055 0%,#4B2A7A 60%,#7C5AA8 100%)}
+  .bigcard ul{list-style:none;margin:18px 0 0;padding:0}
+  .bigcard li{position:relative;padding-left:24px;margin-bottom:10px;font-size:16px;color:rgba(255,255,255,.92)}
+  .bigcard li::before{content:"";position:absolute;left:0;top:.58em;width:9px;height:9px;border-radius:50%;background:#fff;opacity:.85}
+
+  /* ---------- numbered ---------- */
+  .grey{background:var(--paper)}
+  .quad{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .num{
+    background:#fff;border-radius:26px;padding:34px 32px;
+    transition:transform .22s ease, box-shadow .22s ease;
+  }
+  .num:hover{transform:translateY(-5px);box-shadow:0 26px 50px -34px rgba(17,17,17,.6)}
+  .num .badge{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:52px;height:32px;border-radius:999px;background:var(--purple);
+    color:#fff;font-size:14px;font-weight:700;letter-spacing:.04em;
+  }
+  .num h3{font-size:23px;margin:26px 0 16px}
+  .num p{margin:0;color:var(--grey);font-size:16px}
+
+  /* ---------- stats band ---------- */
+  .band{
+    background:linear-gradient(160deg,#101433 0%,#26305E 55%,#5C6FA8 100%);
+    color:#fff;border-radius:34px;padding:64px 56px;
+    display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;
+  }
+  .band h2{font-size:clamp(34px,4.6vw,60px)}
+  .band p{margin:20px 0 0;color:rgba(255,255,255,.82);max-width:40ch}
+  .figs{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+  .fig .n{font-size:clamp(38px,4.4vw,58px);font-weight:800;letter-spacing:-.045em;line-height:1}
+  .fig .t{margin-top:10px;font-size:15px;color:rgba(255,255,255,.78)}
+
+  /* ---------- rows ---------- */
+  .rows{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .row{
+    background:var(--paper);border-radius:26px;padding:32px 34px;
+    transition:transform .22s ease, background .22s ease;
+  }
+  .row:hover{transform:translateY(-4px);background:#EDEFF3}
+  .row h3{font-size:19px;margin:0 0 14px}
+  .row p{margin:0;color:var(--grey);font-size:16px}
+
+  /* ---------- gaps ---------- */
+  .gaps{display:flex;flex-direction:column;gap:14px;max-width:840px;margin:0 auto}
+  .gap{
+    border:1px solid rgba(17,17,17,.14);border-radius:22px;padding:26px 30px;
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .gap:hover{border-color:var(--coral);transform:translateY(-3px)}
+  .gap b{display:block;margin-bottom:6px;font-size:17px}
+  .gap span{color:var(--grey);font-size:16px}
+
+  /* ---------- cta ---------- */
+  .cta{
+    background:linear-gradient(160deg,#C4344B 0%,#E4533C 45%,#F7C49A 100%);
+    border-radius:34px;padding:76px 56px;text-align:center;color:#fff;
+  }
+  .cta h2{font-size:clamp(32px,4.6vw,58px);max-width:18ch;margin:0 auto}
+  .cta p{margin:20px auto 0;max-width:44ch;color:rgba(255,255,255,.9)}
+  .cta .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+
+  /* ---------- footer ---------- */
+  footer{padding:72px 0 56px;border-top:1px solid rgba(17,17,17,.08);margin-top:96px}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+  .fgrid h4{font-size:15px;font-weight:600;color:var(--grey);margin:0 0 18px}
+  .fgrid a{display:block;text-decoration:none;font-weight:600;margin-bottom:12px;transition:color .18s ease}
+  .fgrid a:hover{color:var(--coral)}
+  .fnote{
+    margin-top:48px;background:var(--paper);border-radius:22px;padding:26px 30px;
+    color:var(--grey);font-size:14px;line-height:1.7;
+  }
+
+  @media (max-width:1000px){
+    section{padding:64px 0}
+    .duo,.quad,.rows,.figs,.fgrid{grid-template-columns:1fr}
+    .band{grid-template-columns:1fr;padding:40px 30px;border-radius:26px}
+    .cta{padding:48px 26px;border-radius:26px}
+    .bigcard{padding:32px 28px;min-height:0}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="https://motyushah.com" target="_blank" rel="noopener">
+      <span>Matvei Shakhurdin</span>
+    </a>
+    <nav>
+      <a href="#own">What I'd own</a>
+      <a href="#fit">The fit</a>
+      <a class="btn btn-line" href="https://motyushah.com" target="_blank" rel="noopener">motyushah.com</a>
+      <a class="btn btn-dark" href="https://t.me/motyushah" target="_blank" rel="noopener">Telegram</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<div class="hero">
+  <div class="wrap">
+    <span class="pill ghost">Project Manager (Growth)</span>
+    <h1>From request to launch, without the chaos</h1>
+    <p>Four years managing projects from brief to delivery – campaigns, digital products, creative production and cross-functional teams</p>
+    <p style="margin-top:14px">Based in Tbilisi, working in Russian and English</p>
+    <div class="btns">
+      <a class="btn btn-white" href="https://t.me/motyushah" target="_blank" rel="noopener">Message me</a>
+      <a class="btn btn-white" style="background:rgba(255,255,255,.2);color:#fff" href="https://motyushah.com" target="_blank" rel="noopener">Portfolio</a>
+    </div>
+    <div class="meta">Tbilisi, Georgia · Russian native · English B2 · 4+ years</div>
+  </div>
+</div>
+
+<!-- ============ WHAT YOU'LL OWN ============ -->
+<section id="own">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="pill">What you'll own</span>
+      <h2>I've been doing this since 2022</h2>
+      <p>Projects come in different shapes, but the PM work behind them is pretty similar – understand the request, turn it into a plan, get the right people together and make sure it ships</p>
+    </div>
+
+    <div class="duo">
+      <div class="bigcard c-coral">
+        <span class="pill ghost">Intake → launch</span>
+        <h3>Campaigns, end to end</h3>
+        <p>I've managed projects from the first client message to final delivery, often with several streams running at the same time</p>
+        <ul>
+          <li>18-month FMCG programme across five GCC markets and Uzbekistan</li>
+          <li>2,000+ creative assets and 300+ influencer integrations</li>
+          <li>6–7 projects running in parallel, each with its own scope, team and budget</li>
+        </ul>
+      </div>
+
+      <div class="bigcard c-dark">
+        <span class="pill ghost">Requirements</span>
+        <h3>Turning requests into actual briefs</h3>
+        <p>A lot of work starts with a message that is nowhere near ready for production, so I'm used to figuring out what is missing before the team starts</p>
+        <ul>
+          <li>discovery with stakeholders and estimates from discipline leads</li>
+          <li>scope, deliverables, owners and deadlines documented before production</li>
+          <li>changes turned into clear change requests instead of disappearing into chats</li>
+        </ul>
+      </div>
+
+      <div class="bigcard c-blue">
+        <span class="pill ghost">Coordination</span>
+        <h3>Keeping launches on track</h3>
+        <p>I've coordinated cross-functional teams of up to 15 people across marketing, design, copy, analytics, legal, finance and external vendors</p>
+        <ul>
+          <li>dependencies between teams mapped before they become blockers</li>
+          <li>weekly status and regular delivery checks</li>
+          <li>risks and deviations raised while there is still time to do something about them</li>
+        </ul>
+      </div>
+
+      <div class="bigcard c-plum">
+        <span class="pill ghost">Quality &amp; workflow</span>
+        <h3>Less manual work, fewer mistakes</h3>
+        <p>I like fixing the process around recurring problems instead of solving the same problem every week</p>
+        <ul>
+          <li>built delivery processes from request to handover at two companies</li>
+          <li>introduced templates, checklists and regular project rituals</li>
+          <li>built seven n8n automations around recurring PM work</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="grey" id="fit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="pill">Why me</span>
+      <h2>Four things worth knowing</h2>
+    </div>
+    <div class="quad">
+      <div class="num">
+        <span class="badge">01</span>
+        <h3>Already in Georgia</h3>
+        <p>I'm based in Tbilisi, so there is no relocation or Russia / Belarus location issue to solve</p>
+      </div>
+      <div class="num">
+        <span class="badge">02</span>
+        <h3>Russian + English</h3>
+        <p>Russian native, English B2 – comfortable with everyday communication, documentation and calls</p>
+      </div>
+      <div class="num">
+        <span class="badge">03</span>
+        <h3>Fintech is familiar</h3>
+        <p>Worked on a year-long programme for a top-5 retail bank with 25 stakeholders across five departments, plus three products inside its mobile app</p>
+      </div>
+      <div class="num">
+        <span class="badge">04</span>
+        <h3>Agency pace is familiar too</h3>
+        <p>Four years in agencies taught me to run several projects at once, work with incomplete inputs and keep clients and teams aligned without turning everything into meetings</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BAND ============ -->
+<section>
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <span class="pill ghost">The numbers</span>
+        <h2 style="margin-top:22px">Not one big project</h2>
+        <p>These are pretty normal numbers for the kind of workload I've been managing</p>
+      </div>
+      <div class="figs">
+        <div class="fig"><div class="n">6–7</div><div class="t">projects running in parallel</div></div>
+        <div class="fig"><div class="n">2,000+</div><div class="t">creative assets delivered in one 18-month programme</div></div>
+        <div class="fig"><div class="n">15</div><div class="t">people in a cross-functional team, plus external vendors</div></div>
+        <div class="fig"><div class="n">7</div><div class="t">working PM automations built and published in one week</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LINE BY LINE ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="pill">Strong fit, line by line</span>
+      <h2>What you asked for</h2>
+    </div>
+    <div class="rows">
+      <div class="row">
+        <h3>3+ years in project management</h3>
+        <p>4+ years across two digital agencies, from Junior PM to Senior PM, with 30+ projects delivered</p>
+      </div>
+      <div class="row">
+        <h3>Stakeholder management</h3>
+        <p>Worked with 25 stakeholders across five client departments on one year-long programme, plus internal teams and external vendors</p>
+      </div>
+      <div class="row">
+        <h3>Attention to detail, many moving parts</h3>
+        <p>Usually 6–7 projects at once, each with its own scope, timeline, resource plan and budget</p>
+      </div>
+      <div class="row">
+        <h3>Structure ambiguous requests</h3>
+        <p>Discovery, estimates, scope, owners, deadlines and risks documented before work starts</p>
+      </div>
+      <div class="row">
+        <h3>Fast-moving tech environment</h3>
+        <p>Projects across fintech, telecom, cybersecurity and digital products, working closely with design and development teams</p>
+      </div>
+      <div class="row">
+        <h3>Basic SQL, close work with analytics</h3>
+        <p>Basic SQL – SELECT, JOIN, GROUP BY</p>
+        <p style="margin-top:10px">Worked closely with analysts and built reporting in Google Sheets and n8n</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AUTOMATIONS ============ -->
+<section class="grey">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="pill">Reducing rework</span>
+      <h2>one day · one PM problem · one working automation</h2>
+      <p>I spent seven days building seven small n8n workflows around repetitive PM work</p>
+      <p style="margin-top:12px">Jira, Gmail, Telegram, Google Sheets, LLM APIs and JavaScript – each workflow solves one problem I've actually had at work</p>
+    </div>
+    <div class="rows">
+      <div class="row"><h3>Intake that asks back</h3><p>An incomplete brief comes back with questions about exactly what is missing, then becomes a Jira task only when there is enough information to start</p></div>
+      <div class="row"><h3>Task ping-pong</h3><p>Reads Jira changelogs and finds tasks that keep returning to statuses they have already left</p></div>
+      <div class="row"><h3>Deadline radar</h3><p>Pulls open and overdue tasks, groups them by owner and sends the team snapshot to Telegram before the morning sync</p></div>
+      <div class="row"><h3>Client update draft</h3><p>Takes everything that moved during the week, sorts it into done, in progress and at risk, then prepares a Gmail draft for review</p></div>
+    </div>
+    <p style="text-align:center;margin-top:34px"><a class="btn btn-line" href="https://motyushah.com/automations" target="_blank" rel="noopener">All seven, including what broke →</a></p>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <span class="pill ghost">Next</span>
+      <h2 style="margin-top:22px">Half an hour should be enough</h2>
+      <p>I'd love to compare what you need from this role with the projects I've been running and see if there's a match</p>
+      <div class="btns">
+        <a class="btn btn-white" href="https://t.me/motyushah" target="_blank" rel="noopener">Telegram @motyushah</a>
+        <a class="btn btn-white" style="background:rgba(255,255,255,.2);color:#fff" href="https://motyushah.com" target="_blank" rel="noopener">motyushah.com</a>
+        <a class="btn btn-white" style="background:rgba(255,255,255,.2);color:#fff" href="mailto:motyushah@gmail.com?subject=Project%20Manager%20(Growth)%20%E2%80%94%20Matvei%20Shakhurdin">motyushah@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo" href="https://motyushah.com" target="_blank" rel="noopener">
+          <span>Matvei Shakhurdin</span>
+        </a>
+        <p style="color:var(--grey);font-size:15px;margin-top:16px">Project Manager<br>Tbilisi, Georgia</p>
+      </div>
+      <div>
+        <h4>Me</h4>
+        <a href="https://motyushah.com" target="_blank" rel="noopener">Portfolio</a>
+        <a href="https://motyushah.com/automations" target="_blank" rel="noopener">Automations</a>
+        <a href="https://www.linkedin.com/in/mottyushah" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="https://t.me/motyushah" target="_blank" rel="noopener">Telegram @motyushah</a>
+        <a href="mailto:motyushah@gmail.com">motyushah@gmail.com</a>
+        <a href="tel:+995595906316">+995 595 906 316</a>
+      </div>
+      <div>
+        <h4>Languages</h4>
+        <a href="#" style="cursor:default">Russian — native</a>
+        <a href="#" style="cursor:default">English — B2</a>
+      </div>
+    </div>
+    <p class="fnote">This page is built in Salmon's visual language on purpose — as a compliment, not a copy. Every illustration, line of copy and piece of code here is mine; nothing was taken from your site, and I'm not affiliated with the company. <span style="color:var(--coral)">Yet.</span></p>
+  </div>
+</footer>
+
+</body>
+</html>
